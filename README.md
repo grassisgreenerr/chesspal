@@ -1,6 +1,6 @@
 # ChessPal - AI Chess Assistant for Chess.com
 
-ChessPal is an AI-powered chess assistant that works both as a Chrome extension for Chess.com and as a standalone web application. Get intelligent move suggestions, playful feedback, and improve your chess game with DeepSeek AI integration.
+ChessPal is an AI-powered chess assistant that works both as a Chrome extension for Chess.com and as a standalone web application. Get intelligent move suggestions, playful feedback, and improve your chess game with DeepSeek/OpenAI integration.
 
 ## 🚀 Features
 
