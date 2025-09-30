@@ -4,7 +4,7 @@ ChessPal is an AI-powered chess assistant that works both as a Chrome extension 
 
 ## 🚀 Features
 
-- **AI Move Suggestions**: Get the best move recommendations powered by DeepSeek AI
+- **AI Move Suggestions**: Get the best move recommendations powered by DeepSeek/OpenAI
 - **Position Analysis**: Detailed explanations of why moves are good or bad
 - **Playful Feedback**: Fun, educational commentary in the style of a chess streamer
 - **Alternative Moves**: See multiple good options with evaluations
