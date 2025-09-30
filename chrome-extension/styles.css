@@ -1,0 +1,329 @@
+/* ChessPal Chrome Extension Styles */
+
+#chesspal-sidebar {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  width: 320px;
+  z-index: 10000;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.chesspal-container {
+  background: #2d3748;
+  border: 1px solid #4a5568;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.chesspal-container.minimized .chesspal-content {
+  display: none;
+}
+
+.chesspal-header {
+  background: #7c3aed;
+  color: white;
+  padding: 12px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.chesspal-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.chesspal-icon {
+  font-size: 18px;
+}
+
+.chesspal-logo h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.chesspal-status {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+}
+
+.status-indicator {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #10b981;
+}
+
+.status-indicator.active {
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.chesspal-content {
+  padding: 16px;
+  max-height: 600px;
+  overflow-y: auto;
+}
+
+.chesspal-panel {
+  background: #1a202c;
+  border: 1px solid #4a5568;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.chesspal-panel:last-child {
+  margin-bottom: 0;
+}
+
+.chesspal-panel h4 {
+  margin: 0 0 12px 0;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.btn-primary {
+  background: #7c3aed;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 16px;
+  width: 100%;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-primary:hover {
+  background: #6d28d9;
+  transform: translateY(-1px);
+}
+
+.btn-primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.btn-secondary {
+  background: #374151;
+  color: #d1d5db;
+  border: 1px solid #4b5563;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  flex: 1;
+}
+
+.btn-secondary:hover {
+  background: #4b5563;
+  color: white;
+}
+
+.analysis-result {
+  background: #1e293b;
+  border: 1px solid #7c3aed;
+  border-radius: 6px;
+  padding: 12px;
+  margin-top: 12px;
+}
+
+.move-suggestion {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+}
+
+.label {
+  color: #9ca3af;
+  font-size: 12px;
+}
+
+.move-text {
+  background: #7c3aed;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-family: monospace;
+  font-weight: 600;
+}
+
+.evaluation {
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.eval-good { background: #10b981; color: white; }
+.eval-slight-good { background: #34d399; color: #064e3b; }
+.eval-slight-bad { background: #fbbf24; color: #78350f; }
+.eval-bad { background: #ef4444; color: white; }
+
+.explanation {
+  color: #d1d5db;
+  font-size: 13px;
+  margin: 8px 0;
+  line-height: 1.4;
+}
+
+.alternatives {
+  margin-top: 8px;
+}
+
+.alternative {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 4px;
+  font-size: 12px;
+}
+
+.alt-label {
+  color: #9ca3af;
+}
+
+.alt-move {
+  font-family: monospace;
+  color: #fbbf24;
+  font-weight: 500;
+}
+
+.alt-eval {
+  color: #9ca3af;
+}
+
+.feedback-content {
+  color: #d1d5db;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.feedback-text {
+  margin: 0;
+  padding: 8px;
+  background: #7c3aed20;
+  border-left: 3px solid #7c3aed;
+  border-radius: 4px;
+}
+
+.error-message {
+  margin: 0;
+  padding: 8px;
+  background: #ef444420;
+  border-left: 3px solid #ef4444;
+  border-radius: 4px;
+  color: #fca5a5;
+}
+
+.success-message {
+  margin: 0;
+  padding: 8px;
+  background: #10b98120;
+  border-left: 3px solid #10b981;
+  border-radius: 4px;
+  color: #6ee7b7;
+}
+
+.setting-item {
+  margin-bottom: 12px;
+}
+
+.setting-item:last-child {
+  margin-bottom: 0;
+}
+
+.setting-item label {
+  display: block;
+  color: #d1d5db;
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+
+.setting-item select {
+  width: 100%;
+  background: #374151;
+  color: white;
+  border: 1px solid #4b5563;
+  border-radius: 4px;
+  padding: 6px 8px;
+  font-size: 13px;
+}
+
+.setting-item input[type="checkbox"] {
+  margin-right: 6px;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.toggle-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.toggle-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  #chesspal-sidebar {
+    width: 280px;
+    right: 10px;
+    top: 10px;
+  }
+}
+
+/* Smooth scrollbar */
+.chesspal-content::-webkit-scrollbar {
+  width: 6px;
+}
+
+.chesspal-content::-webkit-scrollbar-track {
+  background: #1a202c;
+}
+
+.chesspal-content::-webkit-scrollbar-thumb {
+  background: #4a5568;
+  border-radius: 3px;
+}
+
+.chesspal-content::-webkit-scrollbar-thumb:hover {
+  background: #718096;
+}

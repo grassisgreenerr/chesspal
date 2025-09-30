@@ -1,0 +1,60 @@
+Project Goal:
+Build “ChessPal” – a Chrome extension and standalone web app that works on chess.com to suggest next moves based on the current board, using a Model Context Protocol (MCP) chess engine and enhanced by DeepSeek API for smart reasoning and playful feedback.
+
+🛠️ Tech Stack:
+- Frontend: HTML, CSS, JS (with Chrome Extension Manifest v3)
+- Backend (optional for Replit-hosted version): Node.js/Express OR Python/Flask
+- AI: DeepSeek API (via fetch or axios)
+- MCP Base: Use [alexandreroman/mcp-chess](https://github.com/alexandreroman/mcp-chess) or [AlexPetrusca/Mephisto](https://github.com/AlexPetrusca/Mephisto) as base engine
+- Deployment: Replit (for web demo) + Chrome Extension
+
+🧩 Features to Build:
+1. 🧠 **Move Suggestion**  
+   - Detect the current board state from chess.com
+   - Use MCP to get best move
+   - Send position to DeepSeek API to enhance it with:
+     - Explanation of why the move works
+     - Two alternative good moves
+     - Estimated rating impact
+2. 🎮 **Interactive UI Elements**  
+   - Floating sidebar on chess.com with:
+     - “Suggest Move” button
+     - “Explain Move” section (DeepSeek result)
+     - Difficulty slider (Beginner to Expert)
+     - “Save Game + Comments” as PGN
+     - “Share” button with screenshot or tweet template
+3. 😄 **Playful Feedback Engine**  
+   - If player makes a blunder, show fun messages like:
+     - “Uh oh! That knight’s toast 🍞”
+     - “Check yourself before you wreck yourself.”
+   - Use emojis, humor, and meme logic
+4. 📦 **Packaging & Deployment**  
+   - Chrome extension packaged with manifest v3
+   - Web UI version hosted on Replit (chesspal.replit.app)
+   - GitHub link, 1-click install button, and README
+
+🔐 Keys & API:
+- Use DeepSeek’s API key from env file or config.js
+- Ensure MCP endpoint is local or tunneled (e.g. using ngrok on Replit backend)
+
+📄 Deliverables:
+- Chrome extension directory
+- `/public` folder with chess.com overlay + style
+- `/src` folder with MCP integration + DeepSeek prompt logic
+- Web UI version hosted on Replit with interactive chessboard and same assistant logic
+- `README.md` with:
+  - Setup instructions
+  - API integration guide
+  - Screenshots + demo GIF
+  - Attribution for MCP repo base
+
+🤝 Bonus:
+- Add a “Coach Mode” toggle to compare user moves with suggested ones and track improvement
+- Option to train on Lichess puzzles for skill upgrade
+
+📣 Style Direction:
+- Bold, clean UI
+- Fun but helpful tone in feedback
+- Think “chess Twitch streamer meets personal trainer”
+
+Please scaffold this as a working Replit project with all components integrated or stubbed for testing.
